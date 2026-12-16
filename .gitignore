@@ -1,0 +1,11 @@
+# Python makes these when it runs
+__pycache__/
+*.pyc
+
+# Mac and editor files
+.DS_Store
+.vscode/
+
+# Secrets and local setups
+.env
+.venv/
